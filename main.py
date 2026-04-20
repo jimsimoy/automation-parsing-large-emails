@@ -1,8 +1,8 @@
 """Entry point: polling loop for a single company config.
 
 Usage:
-    venv/bin/python main.py --company euromovers
-    COMPANY=euromovers venv/bin/python main.py
+    venv/bin/python main.py --company myorg
+    COMPANY=myorg venv/bin/python main.py
 """
 import time
 import config as cfg_module

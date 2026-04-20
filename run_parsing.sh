@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # run_parsing.sh — start the large-email processing service for a given company.
 # Usage: bash run_parsing.sh <company>
-# Example: bash run_parsing.sh euromovers
+# Example: bash run_parsing.sh myorg
 
 set -euo pipefail
 
@@ -10,7 +10,7 @@ VENV="$BASE_DIR/venv"
 
 if [ -z "${1:-}" ]; then
     echo "Usage: bash run_parsing.sh <company>"
-    echo "Example: bash run_parsing.sh euromovers"
+    echo "Example: bash run_parsing.sh myorg"
     exit 1
 fi
 

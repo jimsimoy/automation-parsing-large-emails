@@ -1,8 +1,8 @@
 """Load company config from config.{company}.json.
 
 Usage:
-    COMPANY=euromovers venv/bin/python main.py
-    venv/bin/python main.py --company euromovers
+    COMPANY=myorg venv/bin/python main.py
+    venv/bin/python main.py --company myorg
 """
 import json
 import os
