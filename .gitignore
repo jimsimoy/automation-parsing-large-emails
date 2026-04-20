@@ -1,0 +1,19 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Company configs with real values — use config.example.json as template
+config.*.json
+!config.example.json
+
+# Secrets — never commit service account keys
+secrets/
+
+# Runtime data
+data/
+
+# Logs
+*.log

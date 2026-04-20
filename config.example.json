@@ -1,0 +1,32 @@
+{
+  "company": "yourcompany",
+
+  "google": {
+    "service_account_json": "/root/server_scripts/automation-parsing-large-emails/secrets/yourcompany_service_account.json",
+    "mailboxes": [
+      "info@yourdomain.com",
+      "support@yourdomain.com"
+    ],
+    "large_email_label": "Large Emails",
+    "parsed_label": "Large Emails Parsed",
+    "large_email_threshold_bytes": 20971520
+  },
+
+  "storage": {
+    "gcs_bucket": "your-bucket-name/optional-folder-prefix",
+    "signed_url_expiry_seconds": 604800
+  },
+
+  "php_endpoint": {
+    "url": "https://your-cms.com/api/inbound-email",
+    "secret": ""
+  },
+
+  "processing": {
+    "dedup_db": "/root/server_scripts/automation-parsing-large-emails/data/yourcompany/dedup.db",
+    "eml_archive": "/root/server_scripts/automation-parsing-large-emails/data/yourcompany/eml_archive",
+    "poll_interval_seconds": 60,
+    "max_retries": 3,
+    "log_level": "INFO"
+  }
+}
