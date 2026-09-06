@@ -1,8 +1,16 @@
 # Large Email Parsing Service
 
-A Python service that handles inbound emails too large for Gmail auto-forwarding or SendGrid Inbound Parse (typically above 20 MB).
+<div align="center">
 
-**Author:** Jan Ivan Simoy — jimsimoy@gmail.com
+<img src="https://img.shields.io/badge/python-3.11%2B-blue.svg?style=flat-square" alt="Python 3.11+">
+<a href="https://github.com/jimsimoy/automation-parsing-large-emails/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square" alt="License: MIT"></a>
+<img src="https://img.shields.io/badge/Google%20Workspace-Gmail%20%2B%20Cloud%20Storage-4285F4.svg?style=flat-square&logo=google&logoColor=white" alt="Google Workspace">
+
+**A Python service that handles inbound emails too large for Gmail auto-forwarding or SendGrid Inbound Parse (typically above 20 MB).**
+
+by [Jan Ivan Simoy](https://github.com/jimsimoy)
+
+</div>
 
 ---
 
@@ -233,4 +241,4 @@ The service mimics the SendGrid Inbound Parse POST format so existing backend en
 
 ## License
 
-MIT
+[MIT](./LICENSE) — free to use, modify, and distribute.
