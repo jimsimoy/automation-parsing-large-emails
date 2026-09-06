@@ -3,7 +3,7 @@
 <div align="center">
 
 <img src="https://img.shields.io/badge/python-3.11%2B-blue.svg?style=flat-square" alt="Python 3.11+">
-<a href="https://github.com/jimsimoy/automation-parsing-large-emails/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square" alt="License: MIT"></a>
+<a href="https://github.com/jimsimoy/large-email-parser/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square" alt="License: MIT"></a>
 <img src="https://img.shields.io/badge/Google%20Workspace-Gmail%20%2B%20Cloud%20Storage-4285F4.svg?style=flat-square&logo=google&logoColor=white" alt="Google Workspace">
 
 **A Python service that handles inbound emails too large for Gmail auto-forwarding or SendGrid Inbound Parse (typically above 20 MB).**
@@ -51,7 +51,7 @@ This service polls the `Large Emails` Gmail label, fetches the raw email via Gma
 
 ```bash
 git clone <repo-url>
-cd automation-parsing-large-emails
+cd large-email-parser
 bash setup.sh
 ```
 
@@ -120,8 +120,8 @@ After=network.target
 [Service]
 Type=simple
 User=root
-WorkingDirectory=/path/to/automation-parsing-large-emails
-ExecStart=/path/to/automation-parsing-large-emails/run_parsing.sh myorg
+WorkingDirectory=/path/to/large-email-parser
+ExecStart=/path/to/large-email-parser/run_parsing.sh myorg
 Restart=on-failure
 RestartSec=10
 
